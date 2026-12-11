@@ -1,0 +1,933 @@
+{
+  "check_10_skills_p5": {
+    "TF-IDF": 0.2074,
+    "Same field": 0.2108,
+    "MiniLM": 0.2019
+  },
+  "overlap": {
+    "one_vs_two": {
+      "mean_shared_of_5": 1.964,
+      "identical_sets_pct": 1.9,
+      "no_overlap_pct": 11.6,
+      "distribution_pct": {
+        "0": 11.6,
+        "1": 28.5,
+        "2": 26.7,
+        "3": 20.1,
+        "4": 11.1,
+        "5": 1.9
+      }
+    },
+    "one_vs_three": {
+      "mean_shared_of_5": 1.543,
+      "identical_sets_pct": 0.6,
+      "no_overlap_pct": 18.9,
+      "distribution_pct": {
+        "0": 18.9,
+        "1": 34.6,
+        "2": 26.6,
+        "3": 13.7,
+        "4": 5.6,
+        "5": 0.6
+      }
+    },
+    "two_vs_three": {
+      "mean_shared_of_5": 1.373,
+      "identical_sets_pct": 0.7,
+      "no_overlap_pct": 29.1,
+      "distribution_pct": {
+        "0": 29.1,
+        "1": 30.3,
+        "2": 21.0,
+        "3": 13.7,
+        "4": 5.1,
+        "5": 0.7
+      }
+    },
+    "best_of_three_p5": 0.3096,
+    "correct_jobs_found_per_user": {
+      "TF-IDF": 1.037,
+      "Same field": 1.054,
+      "MiniLM": 1.009
+    },
+    "correct_jobs_found_by_any_mode": 1.819
+  },
+  "by_soc_group": [
+    {
+      "group": "Architecture & Engineering",
+      "TF-IDF": 0.1952,
+      "Same field": 0.2226,
+      "MiniLM": 0.2345,
+      "n": 56,
+      "best": "MiniLM",
+      "spread": 0.0393
+    },
+    {
+      "group": "Arts, Design & Media",
+      "TF-IDF": 0.2034,
+      "Same field": 0.2581,
+      "MiniLM": 0.2256,
+      "n": 39,
+      "best": "Same field",
+      "spread": 0.0547
+    },
+    {
+      "group": "Building & Grounds",
+      "TF-IDF": 0.0,
+      "Same field": 0.0,
+      "MiniLM": 0.0,
+      "n": 3,
+      "best": "TF-IDF",
+      "spread": 0.0
+    },
+    {
+      "group": "Business & Financial",
+      "TF-IDF": 0.1806,
+      "Same field": 0.1875,
+      "MiniLM": 0.2139,
+      "n": 48,
+      "best": "MiniLM",
+      "spread": 0.0333
+    },
+    {
+      "group": "Community & Social Service",
+      "TF-IDF": 0.1524,
+      "Same field": 0.0952,
+      "MiniLM": 0.1,
+      "n": 14,
+      "best": "TF-IDF",
+      "spread": 0.0572
+    },
+    {
+      "group": "Computer & Math",
+      "TF-IDF": 0.2481,
+      "Same field": 0.3074,
+      "MiniLM": 0.3259,
+      "n": 36,
+      "best": "MiniLM",
+      "spread": 0.0778
+    },
+    {
+      "group": "Construction & Extraction",
+      "TF-IDF": 0.2465,
+      "Same field": 0.2909,
+      "MiniLM": 0.2,
+      "n": 33,
+      "best": "Same field",
+      "spread": 0.0909
+    },
+    {
+      "group": "Education & Library",
+      "TF-IDF": 0.2984,
+      "Same field": 0.2896,
+      "MiniLM": 0.2962,
+      "n": 61,
+      "best": "TF-IDF",
+      "spread": 0.0088
+    },
+    {
+      "group": "Farming, Fishing & Forestry",
+      "TF-IDF": 0.0857,
+      "Same field": 0.0667,
+      "MiniLM": 0.0857,
+      "n": 7,
+      "best": "TF-IDF",
+      "spread": 0.019
+    },
+    {
+      "group": "Food Preparation",
+      "TF-IDF": 0.3333,
+      "Same field": 0.3,
+      "MiniLM": 0.275,
+      "n": 8,
+      "best": "TF-IDF",
+      "spread": 0.0583
+    },
+    {
+      "group": "Healthcare Practitioners",
+      "TF-IDF": 0.2881,
+      "Same field": 0.293,
+      "MiniLM": 0.2346,
+      "n": 81,
+      "best": "Same field",
+      "spread": 0.0584
+    },
+    {
+      "group": "Healthcare Support",
+      "TF-IDF": 0.1889,
+      "Same field": 0.1667,
+      "MiniLM": 0.1667,
+      "n": 12,
+      "best": "TF-IDF",
+      "spread": 0.0222
+    },
+    {
+      "group": "Installation & Repair",
+      "TF-IDF": 0.0917,
+      "Same field": 0.0708,
+      "MiniLM": 0.0917,
+      "n": 32,
+      "best": "TF-IDF",
+      "spread": 0.0209
+    },
+    {
+      "group": "Legal",
+      "TF-IDF": 0.181,
+      "Same field": 0.181,
+      "MiniLM": 0.2381,
+      "n": 7,
+      "best": "MiniLM",
+      "spread": 0.0571
+    },
+    {
+      "group": "Life, Physical & Social Science",
+      "TF-IDF": 0.2056,
+      "Same field": 0.2144,
+      "MiniLM": 0.1633,
+      "n": 60,
+      "best": "Same field",
+      "spread": 0.0511
+    },
+    {
+      "group": "Management",
+      "TF-IDF": 0.1937,
+      "Same field": 0.2075,
+      "MiniLM": 0.1962,
+      "n": 53,
+      "best": "Same field",
+      "spread": 0.0138
+    },
+    {
+      "group": "Office & Admin Support",
+      "TF-IDF": 0.1518,
+      "Same field": 0.1404,
+      "MiniLM": 0.1489,
+      "n": 47,
+      "best": "TF-IDF",
+      "spread": 0.0114
+    },
+    {
+      "group": "Personal Care",
+      "TF-IDF": 0.12,
+      "Same field": 0.1378,
+      "MiniLM": 0.1378,
+      "n": 15,
+      "best": "Same field",
+      "spread": 0.0178
+    },
+    {
+      "group": "Production",
+      "TF-IDF": 0.16,
+      "Same field": 0.139,
+      "MiniLM": 0.1543,
+      "n": 35,
+      "best": "TF-IDF",
+      "spread": 0.021
+    },
+    {
+      "group": "Protective Service",
+      "TF-IDF": 0.2727,
+      "Same field": 0.2333,
+      "MiniLM": 0.2212,
+      "n": 22,
+      "best": "TF-IDF",
+      "spread": 0.0515
+    },
+    {
+      "group": "Sales",
+      "TF-IDF": 0.1579,
+      "Same field": 0.1053,
+      "MiniLM": 0.1158,
+      "n": 19,
+      "best": "TF-IDF",
+      "spread": 0.0526
+    },
+    {
+      "group": "Transportation",
+      "TF-IDF": 0.1531,
+      "Same field": 0.1062,
+      "MiniLM": 0.1556,
+      "n": 27,
+      "best": "MiniLM",
+      "spread": 0.0494
+    }
+  ],
+  "by_profile_size": [
+    {
+      "group": "25-50% (14-21 skills)",
+      "TF-IDF": 0.1959,
+      "Same field": 0.1756,
+      "MiniLM": 0.1724,
+      "n": 164,
+      "best": "TF-IDF",
+      "spread": 0.0235
+    },
+    {
+      "group": "50-75% (22-36 skills)",
+      "TF-IDF": 0.2712,
+      "Same field": 0.2682,
+      "MiniLM": 0.2579,
+      "n": 175,
+      "best": "TF-IDF",
+      "spread": 0.0133
+    },
+    {
+      "group": "largest 25% (37-423 skills)",
+      "TF-IDF": 0.2117,
+      "Same field": 0.2546,
+      "MiniLM": 0.2625,
+      "n": 177,
+      "best": "MiniLM",
+      "spread": 0.0508
+    },
+    {
+      "group": "smallest 25% (1-13 skills)",
+      "TF-IDF": 0.1568,
+      "Same field": 0.1504,
+      "MiniLM": 0.1229,
+      "n": 199,
+      "best": "TF-IDF",
+      "spread": 0.0339
+    }
+  ],
+  "by_query_size": {
+    "3": {
+      "TF-IDF": {
+        "p5": 0.1299,
+        "hit5": 0.4499
+      },
+      "Same field": {
+        "p5": 0.1448,
+        "hit5": 0.3921
+      },
+      "MiniLM": {
+        "p5": 0.1224,
+        "hit5": 0.3855
+      }
+    },
+    "5": {
+      "TF-IDF": {
+        "p5": 0.1621,
+        "hit5": 0.5249
+      },
+      "Same field": {
+        "p5": 0.1723,
+        "hit5": 0.4713
+      },
+      "MiniLM": {
+        "p5": 0.1463,
+        "hit5": 0.449
+      }
+    },
+    "10": {
+      "TF-IDF": {
+        "p5": 0.2074,
+        "hit5": 0.6252
+      },
+      "Same field": {
+        "p5": 0.2108,
+        "hit5": 0.5464
+      },
+      "MiniLM": {
+        "p5": 0.2019,
+        "hit5": 0.5804
+      }
+    },
+    "20": {
+      "TF-IDF": {
+        "p5": 0.2441,
+        "hit5": 0.6695
+      },
+      "Same field": {
+        "p5": 0.242,
+        "hit5": 0.6056
+      },
+      "MiniLM": {
+        "p5": 0.2377,
+        "hit5": 0.6289
+      }
+    }
+  },
+  "by_query_size_paired": {
+    "3": {
+      "two": {
+        "p5": {
+          "diff_vs_tfidf": 0.0149,
+          "ci95": [
+            0.0064,
+            0.0237
+          ],
+          "p": 0.0077,
+          "wins": 238,
+          "losses": 213,
+          "ties": 264
+        },
+        "hit5": {
+          "diff_vs_tfidf": -0.0578,
+          "ci95": [
+            -0.0807,
+            -0.035
+          ],
+          "p": 0.0,
+          "wins": 135,
+          "losses": 209,
+          "ties": 371
+        }
+      },
+      "three": {
+        "p5": {
+          "diff_vs_tfidf": -0.0075,
+          "ci95": [
+            -0.0153,
+            0.0007
+          ],
+          "p": 0.0557,
+          "wins": 208,
+          "losses": 248,
+          "ties": 259
+        },
+        "hit5": {
+          "diff_vs_tfidf": -0.0643,
+          "ci95": [
+            -0.0895,
+            -0.0392
+          ],
+          "p": 0.0,
+          "wins": 141,
+          "losses": 241,
+          "ties": 333
+        }
+      }
+    },
+    "5": {
+      "two": {
+        "p5": {
+          "diff_vs_tfidf": 0.0102,
+          "ci95": [
+            0.0006,
+            0.02
+          ],
+          "p": 0.104,
+          "wins": 245,
+          "losses": 223,
+          "ties": 247
+        },
+        "hit5": {
+          "diff_vs_tfidf": -0.0536,
+          "ci95": [
+            -0.0788,
+            -0.0289
+          ],
+          "p": 0.0,
+          "wins": 146,
+          "losses": 203,
+          "ties": 366
+        }
+      },
+      "three": {
+        "p5": {
+          "diff_vs_tfidf": -0.0159,
+          "ci95": [
+            -0.0253,
+            -0.0062
+          ],
+          "p": 0.0001,
+          "wins": 217,
+          "losses": 286,
+          "ties": 212
+        },
+        "hit5": {
+          "diff_vs_tfidf": -0.076,
+          "ci95": [
+            -0.1012,
+            -0.0494
+          ],
+          "p": 0.0,
+          "wins": 139,
+          "losses": 246,
+          "ties": 330
+        }
+      }
+    },
+    "10": {
+      "two": {
+        "p5": {
+          "diff_vs_tfidf": 0.0034,
+          "ci95": [
+            -0.0067,
+            0.0139
+          ],
+          "p": 0.8498,
+          "wins": 239,
+          "losses": 240,
+          "ties": 236
+        },
+        "hit5": {
+          "diff_vs_tfidf": -0.0788,
+          "ci95": [
+            -0.1063,
+            -0.0508
+          ],
+          "p": 0.0,
+          "wins": 108,
+          "losses": 195,
+          "ties": 412
+        }
+      },
+      "three": {
+        "p5": {
+          "diff_vs_tfidf": -0.0055,
+          "ci95": [
+            -0.016,
+            0.0058
+          ],
+          "p": 0.1209,
+          "wins": 233,
+          "losses": 251,
+          "ties": 231
+        },
+        "hit5": {
+          "diff_vs_tfidf": -0.0448,
+          "ci95": [
+            -0.0727,
+            -0.0154
+          ],
+          "p": 0.0012,
+          "wins": 137,
+          "losses": 178,
+          "ties": 400
+        }
+      }
+    },
+    "20": {
+      "two": {
+        "p5": {
+          "diff_vs_tfidf": -0.0021,
+          "ci95": [
+            -0.0144,
+            0.0103
+          ],
+          "p": 0.3997,
+          "wins": 202,
+          "losses": 203,
+          "ties": 310
+        },
+        "hit5": {
+          "diff_vs_tfidf": -0.0639,
+          "ci95": [
+            -0.096,
+            -0.0331
+          ],
+          "p": 0.0001,
+          "wins": 75,
+          "losses": 130,
+          "ties": 510
+        }
+      },
+      "three": {
+        "p5": {
+          "diff_vs_tfidf": -0.0064,
+          "ci95": [
+            -0.0179,
+            0.0055
+          ],
+          "p": 0.1495,
+          "wins": 204,
+          "losses": 217,
+          "ties": 294
+        },
+        "hit5": {
+          "diff_vs_tfidf": -0.0406,
+          "ci95": [
+            -0.0695,
+            -0.0103
+          ],
+          "p": 0.0075,
+          "wins": 80,
+          "losses": 116,
+          "ties": 519
+        }
+      }
+    }
+  },
+  "ceiling": {
+    "perfect_ranking_p5": 0.9771,
+    "mean_related_jobs": 8.76,
+    "full_profile_p5": {
+      "TF-IDF": 0.2708,
+      "Same field": 0.259,
+      "MiniLM": 0.2523
+    },
+    "separation": {
+      "TF-IDF": {
+        "auc": 0.8199,
+        "similarity_to_related": 0.1905,
+        "similarity_to_unrelated": 0.0534
+      },
+      "MiniLM": {
+        "auc": 0.7971,
+        "similarity_to_related": 0.8752,
+        "similarity_to_unrelated": 0.8047
+      },
+      "related_jobs_sharing_no_skill_pct": 1.4
+    }
+  },
+  "fixes": {
+    "3": {
+      "means": {
+        "TF-IDF": {
+          "p5": 0.1299,
+          "hit5": 0.4499
+        },
+        "Same field": {
+          "p5": 0.1448,
+          "hit5": 0.3921
+        },
+        "MiniLM": {
+          "p5": 0.1224,
+          "hit5": 0.3855
+        },
+        "MiniLM, IDF-weighted": {
+          "p5": 0.1439,
+          "hit5": 0.4471
+        },
+        "Hybrid TF-IDF + MiniLM": {
+          "p5": 0.1332,
+          "hit5": 0.4298
+        },
+        "Hybrid TF-IDF + MiniLM IDF": {
+          "p5": 0.151,
+          "hit5": 0.4848
+        },
+        "Hybrid of all three": {
+          "p5": 0.1372,
+          "hit5": 0.3986
+        }
+      },
+      "paired_vs_tfidf": {
+        "Same field": {
+          "p5": {
+            "diff_vs_tfidf": 0.0149,
+            "ci95": [
+              0.0064,
+              0.0237
+            ],
+            "p": 0.0077,
+            "wins": 238,
+            "losses": 213,
+            "ties": 264
+          },
+          "hit5": {
+            "diff_vs_tfidf": -0.0578,
+            "ci95": [
+              -0.0807,
+              -0.035
+            ],
+            "p": 0.0,
+            "wins": 135,
+            "losses": 209,
+            "ties": 371
+          }
+        },
+        "MiniLM": {
+          "p5": {
+            "diff_vs_tfidf": -0.0075,
+            "ci95": [
+              -0.0153,
+              0.0007
+            ],
+            "p": 0.0557,
+            "wins": 208,
+            "losses": 248,
+            "ties": 259
+          },
+          "hit5": {
+            "diff_vs_tfidf": -0.0643,
+            "ci95": [
+              -0.0895,
+              -0.0392
+            ],
+            "p": 0.0,
+            "wins": 141,
+            "losses": 241,
+            "ties": 333
+          }
+        },
+        "MiniLM, IDF-weighted": {
+          "p5": {
+            "diff_vs_tfidf": 0.014,
+            "ci95": [
+              0.0067,
+              0.0214
+            ],
+            "p": 0.0004,
+            "wins": 237,
+            "losses": 197,
+            "ties": 281
+          },
+          "hit5": {
+            "diff_vs_tfidf": -0.0028,
+            "ci95": [
+              -0.0238,
+              0.0186
+            ],
+            "p": 0.4472,
+            "wins": 151,
+            "losses": 166,
+            "ties": 398
+          }
+        },
+        "Hybrid TF-IDF + MiniLM": {
+          "p5": {
+            "diff_vs_tfidf": 0.0034,
+            "ci95": [
+              -0.0027,
+              0.0095
+            ],
+            "p": 0.4864,
+            "wins": 197,
+            "losses": 189,
+            "ties": 329
+          },
+          "hit5": {
+            "diff_vs_tfidf": -0.02,
+            "ci95": [
+              -0.0387,
+              -0.0005
+            ],
+            "p": 0.0038,
+            "wins": 123,
+            "losses": 167,
+            "ties": 425
+          }
+        },
+        "Hybrid TF-IDF + MiniLM IDF": {
+          "p5": {
+            "diff_vs_tfidf": 0.0211,
+            "ci95": [
+              0.0158,
+              0.0264
+            ],
+            "p": 0.0,
+            "wins": 238,
+            "losses": 105,
+            "ties": 372
+          },
+          "hit5": {
+            "diff_vs_tfidf": 0.035,
+            "ci95": [
+              0.0191,
+              0.0508
+            ],
+            "p": 0.0005,
+            "wins": 141,
+            "losses": 81,
+            "ties": 493
+          }
+        },
+        "Hybrid of all three": {
+          "p5": {
+            "diff_vs_tfidf": 0.0074,
+            "ci95": [
+              0.0001,
+              0.0145
+            ],
+            "p": 0.3311,
+            "wins": 217,
+            "losses": 206,
+            "ties": 292
+          },
+          "hit5": {
+            "diff_vs_tfidf": -0.0513,
+            "ci95": [
+              -0.0723,
+              -0.0303
+            ],
+            "p": 0.0,
+            "wins": 122,
+            "losses": 201,
+            "ties": 392
+          }
+        }
+      }
+    },
+    "10": {
+      "means": {
+        "TF-IDF": {
+          "p5": 0.2074,
+          "hit5": 0.6252
+        },
+        "Same field": {
+          "p5": 0.2108,
+          "hit5": 0.5464
+        },
+        "MiniLM": {
+          "p5": 0.2019,
+          "hit5": 0.5804
+        },
+        "MiniLM, IDF-weighted": {
+          "p5": 0.2273,
+          "hit5": 0.635
+        },
+        "Hybrid TF-IDF + MiniLM": {
+          "p5": 0.2197,
+          "hit5": 0.6191
+        },
+        "Hybrid TF-IDF + MiniLM IDF": {
+          "p5": 0.243,
+          "hit5": 0.6746
+        },
+        "Hybrid of all three": {
+          "p5": 0.2035,
+          "hit5": 0.5599
+        }
+      },
+      "paired_vs_tfidf": {
+        "Same field": {
+          "p5": {
+            "diff_vs_tfidf": 0.0034,
+            "ci95": [
+              -0.0067,
+              0.0139
+            ],
+            "p": 0.8498,
+            "wins": 239,
+            "losses": 240,
+            "ties": 236
+          },
+          "hit5": {
+            "diff_vs_tfidf": -0.0788,
+            "ci95": [
+              -0.1063,
+              -0.0508
+            ],
+            "p": 0.0,
+            "wins": 108,
+            "losses": 195,
+            "ties": 412
+          }
+        },
+        "MiniLM": {
+          "p5": {
+            "diff_vs_tfidf": -0.0055,
+            "ci95": [
+              -0.016,
+              0.0058
+            ],
+            "p": 0.1209,
+            "wins": 233,
+            "losses": 251,
+            "ties": 231
+          },
+          "hit5": {
+            "diff_vs_tfidf": -0.0448,
+            "ci95": [
+              -0.0727,
+              -0.0154
+            ],
+            "p": 0.0012,
+            "wins": 137,
+            "losses": 178,
+            "ties": 400
+          }
+        },
+        "MiniLM, IDF-weighted": {
+          "p5": {
+            "diff_vs_tfidf": 0.02,
+            "ci95": [
+              0.0099,
+              0.0308
+            ],
+            "p": 0.0011,
+            "wins": 264,
+            "losses": 198,
+            "ties": 253
+          },
+          "hit5": {
+            "diff_vs_tfidf": 0.0098,
+            "ci95": [
+              -0.0154,
+              0.035
+            ],
+            "p": 0.3556,
+            "wins": 149,
+            "losses": 132,
+            "ties": 434
+          }
+        },
+        "Hybrid TF-IDF + MiniLM": {
+          "p5": {
+            "diff_vs_tfidf": 0.0123,
+            "ci95": [
+              0.0037,
+              0.0211
+            ],
+            "p": 0.023,
+            "wins": 256,
+            "losses": 187,
+            "ties": 272
+          },
+          "hit5": {
+            "diff_vs_tfidf": -0.0061,
+            "ci95": [
+              -0.0298,
+              0.0177
+            ],
+            "p": 0.7698,
+            "wins": 135,
+            "losses": 121,
+            "ties": 459
+          }
+        },
+        "Hybrid TF-IDF + MiniLM IDF": {
+          "p5": {
+            "diff_vs_tfidf": 0.0356,
+            "ci95": [
+              0.0274,
+              0.0435
+            ],
+            "p": 0.0,
+            "wins": 290,
+            "losses": 120,
+            "ties": 305
+          },
+          "hit5": {
+            "diff_vs_tfidf": 0.0494,
+            "ci95": [
+              0.0298,
+              0.069
+            ],
+            "p": 0.0,
+            "wins": 145,
+            "losses": 61,
+            "ties": 509
+          }
+        },
+        "Hybrid of all three": {
+          "p5": {
+            "diff_vs_tfidf": -0.0038,
+            "ci95": [
+              -0.0129,
+              0.0053
+            ],
+            "p": 0.2554,
+            "wins": 213,
+            "losses": 222,
+            "ties": 280
+          },
+          "hit5": {
+            "diff_vs_tfidf": -0.0653,
+            "ci95": [
+              -0.0909,
+              -0.0387
+            ],
+            "p": 0.0,
+            "wins": 106,
+            "losses": 179,
+            "ties": 430
+          }
+        }
+      }
+    }
+  }
+}
