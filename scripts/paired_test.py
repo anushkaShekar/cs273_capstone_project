@@ -93,7 +93,8 @@ def compare(a, b):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--related", required=True, help="O*NET Related Occupations (.xlsx, .txt or .csv)")
+    parser.add_argument("--related", default=str(ROOT / "backend" / "data" / "related_occupations.csv"),
+                        help="O*NET Related Occupations (.xlsx, .txt or .csv)")
     parser.add_argument("--query-size", type=int, default=QUERY_SIZE)
     args = parser.parse_args()
 
