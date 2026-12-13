@@ -104,6 +104,10 @@ python scripts/smoke_test.py
 
 The data comes from the [O*NET](https://www.onetcenter.org/) Software Skills file. The raw file is kept in Google Drive because of its size. Only `occupation_skill_profiles.csv` is needed to run the app.
 
+## AI usage
 
-## AI Usage
- Anthropic Claude was used to generate the code.
+We used Anthropic's Claude as a coding assistant to write much of the code. We chose the data, the models and the evaluation, and we checked the results ourselves:
+
+- **Evaluation against an answer key.** Every model is scored on O\*NET's list of related occupations, using precision@5 and Hit@5 (`scripts/evaluate.py`), plus AUC in the mode analysis (`scripts/analyze_modes.py`).
+- **Significance testing.** Paired tests check whether differences between the three modes are real or noise (`scripts/paired_test.py`). The modes the app serves reproduce the logged metrics exactly.
+- **Finding weaknesses.** The analysis in `docs/mode_analysis.md` found that plain averaging of MiniLM embeddings makes every job look alike, and that weighting skills by rarity (IDF) and combining that with exact-skill matching raises precision@5 from 0.207 to 0.243.
